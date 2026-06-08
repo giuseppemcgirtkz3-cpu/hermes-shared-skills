@@ -2,16 +2,12 @@
 
 共享 skills 仓库，供 Hermes / Multica / Claude Code 等 AI Agent 使用。
 
-## 目录结构
+内含 skill：
 
-```
-skills/
-  graphiti/     — Graphiti 时序知识图谱引擎集成
-```
+- **graphiti** — Graphiti 时序知识图谱引擎集成（SKILL.md 在根目录）
 
 ## 在 Multica 中导入
 
-以 graphiti 为例：
 ```
-github.com/giuseppemcgirtkz3-cpu/hermes-shared-skills/tree/main/skills/graphiti
+github.com/giuseppemcgirtkz3-cpu/hermes-shared-skills
 ```
